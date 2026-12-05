@@ -4,12 +4,12 @@
 
 Welcome to my GitHub portfolio!
 
-I'm an aspiring software developer building my programming knowledge through university coursework and practical projects. I enjoy exploring programming concepts, solving problems, and developing applications while continuously improving my skills.
+I'm an aspiring software developer and engineer; building my programming knowledge through university coursework and practical projects. I enjoy exploring programming concepts, solving problems, and developing applications while continuously improving my skills.
 
 ## 🛠️ Technical Skills
 
-- **Programming Languages:** C++
-- **Frameworks & Libraries:** Qt
+- **Programming Languages:** C++, GDScript
+- **Frameworks & Libraries:** Qt, Godot
 - **Core Concepts:**
   - Object-Oriented Programming (OOP)
   - Data Structures and Algorithms
@@ -43,7 +43,7 @@ My repositories contain university programming assignments and implementations t
 
 ## 🎯 Currently Working On
 
-- Strengthening my C++ programming skills.
+- Strengthening my programming skills.
 - Improving my understanding of software design and architecture.
 - Developing practical applications.
 - Learning better programming practices and version control with Git.
