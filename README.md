@@ -1,6 +1,6 @@
 # Hi, I'm ssekani 👋
 
-### Aspiring Software Developer | C++ Programmer
+### Aspiring Software Developer | C++, GDScript Programmer
 
 Welcome to my GitHub portfolio!
 
