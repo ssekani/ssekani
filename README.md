@@ -31,7 +31,7 @@ My repositories contain university programming assignments and implementations t
 
 ### Data Structures & Algorithms
 
-- **COS2611 – Assignment 02:** Binary trees and Prim's Minimum Spanning Tree algorithm.
+- **COS2611 – Assignment 02 (2023):** Binary trees and Prim's Minimum Spanning Tree algorithm.
 
 ### Qt & Application Development
 
