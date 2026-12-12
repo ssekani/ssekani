@@ -8,7 +8,7 @@ I'm an aspiring software developer and engineer; building my programming knowled
 
 ## 🛠️ Technical Skills
 
-- **Programming Languages:** C++, GDScript
+- **Programming Languages:** C++, MATLAB, GDScript
 - **Frameworks & Libraries:** Qt, Godot
 - **Core Concepts:**
   - Object-Oriented Programming (OOP)
